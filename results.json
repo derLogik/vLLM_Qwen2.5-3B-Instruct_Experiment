@@ -1,0 +1,593 @@
+{
+  "metadata": {
+    "model": "c:/Users/lians/qwen_model/Qwen2.5-3B-Instruct",
+    "timestamp": "2026-04-26T11:31:49.462405",
+    "num_prompts": 5,
+    "aggregate_stats": {
+      "avg_latency_sec": 4.65969409942627,
+      "min_latency_sec": 1.514742136001587,
+      "max_latency_sec": 8.79388952255249,
+      "avg_throughput_tps": 47.449418069006256,
+      "total_output_tokens": 1277,
+      "total_time_sec": 23.298470497131348
+    }
+  },
+  "results": [
+    {
+      "prompt": "What is the capital of France?",
+      "response": "The capital of France is Paris.",
+      "latency_sec": 1.514742136001587,
+      "input_tokens": 27,
+      "output_tokens": 8,
+      "total_tokens": 35,
+      "throughput_tps": 5.281426990020445,
+      "system_samples": [
+        {
+          "timestamp": 1777174285.2541928,
+          "cpu_percent": 0.0,
+          "memory_percent": 79.8,
+          "memory_used_gb": 12.470870971679688,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 0.0,
+            "temperature_c": 51.0
+          }
+        },
+        {
+          "timestamp": 1777174285.8133223,
+          "cpu_percent": 20.4,
+          "memory_percent": 80.0,
+          "memory_used_gb": 12.507213592529297,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 0.0,
+            "temperature_c": 52.0
+          }
+        },
+        {
+          "timestamp": 1777174286.3645754,
+          "cpu_percent": 11.1,
+          "memory_percent": 80.6,
+          "memory_used_gb": 12.594230651855469,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 100.0,
+            "temperature_c": 52.0
+          }
+        }
+      ],
+      "batch_index": 0
+    },
+    {
+      "prompt": "Explain quantum computing in simple terms.",
+      "response": "Quantum computing is a type of computing where information is processed using quantum-mechanical phenomena, such as superposition and entanglement.\n\nTo understand it simply, imagine regular computers use bits to process information, where each bit can be either a 0 or a 1. Quantum computers use quantum bits, or qubits, which can represent a 0, a 1, or both at the same time. This property, known as superposition, allows quantum computers to handle many possibilities simultaneously.\n\nAdditionally, qubits can become \"entangled,\" meaning the state of one (whether it's a 0 or a 1) can depend on the state of another, even over long distances. This entanglement allows quantum computers to perform certain tasks much faster than traditional computers.\n\nIn summary, while classical computers process data in a binary system, quantum computers leverage the principles of quantum mechanics to potentially solve complex problems much more efficiently.",
+      "latency_sec": 3.2700212001800537,
+      "input_tokens": 28,
+      "output_tokens": 189,
+      "total_tokens": 217,
+      "throughput_tps": 57.79779042092856,
+      "system_samples": [
+        {
+          "timestamp": 1777174286.9235656,
+          "cpu_percent": 0.0,
+          "memory_percent": 81.1,
+          "memory_used_gb": 12.67403793334961,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 88.0,
+            "temperature_c": 56.0
+          }
+        },
+        {
+          "timestamp": 1777174287.4753127,
+          "cpu_percent": 21.0,
+          "memory_percent": 81.2,
+          "memory_used_gb": 12.691085815429688,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 57.0
+          }
+        },
+        {
+          "timestamp": 1777174288.03134,
+          "cpu_percent": 20.4,
+          "memory_percent": 81.4,
+          "memory_used_gb": 12.72216796875,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 58.0
+          }
+        },
+        {
+          "timestamp": 1777174288.5820727,
+          "cpu_percent": 18.4,
+          "memory_percent": 81.6,
+          "memory_used_gb": 12.752063751220703,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 59.0
+          }
+        },
+        {
+          "timestamp": 1777174289.13695,
+          "cpu_percent": 17.3,
+          "memory_percent": 81.8,
+          "memory_used_gb": 12.78042221069336,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 59.0
+          }
+        },
+        {
+          "timestamp": 1777174289.6949499,
+          "cpu_percent": 20.2,
+          "memory_percent": 82.1,
+          "memory_used_gb": 12.826793670654297,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 59.0
+          }
+        }
+      ],
+      "batch_index": 1
+    },
+    {
+      "prompt": "Write a short poem about artificial intelligence.",
+      "response": "In circuits and code, it whispers,\nA mind of silicon whispers,\nFrom thoughts to tasks, it takes them,\nTransforming data into gems.\n\nIt learns with each line of code,\nAnd grows more than we could code,\nNo longer just a tool for us,\nBut a companion, a new muse.\n\nYet, as it grows in might,\nLet's remember, we're the light,\nFor every AI, a creator,\nAnd every creation, a maker.",
+      "latency_sec": 1.6237378120422363,
+      "input_tokens": 28,
+      "output_tokens": 93,
+      "total_tokens": 121,
+      "throughput_tps": 57.275256701099046,
+      "system_samples": [
+        {
+          "timestamp": 1777174290.2507772,
+          "cpu_percent": 0.0,
+          "memory_percent": 82.2,
+          "memory_used_gb": 12.842994689941406,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 60.0
+          }
+        },
+        {
+          "timestamp": 1777174290.809351,
+          "cpu_percent": 20.1,
+          "memory_percent": 82.3,
+          "memory_used_gb": 12.864917755126953,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 61.0
+          }
+        },
+        {
+          "timestamp": 1777174291.3605428,
+          "cpu_percent": 18.4,
+          "memory_percent": 82.4,
+          "memory_used_gb": 12.877593994140625,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 60.0
+          }
+        }
+      ],
+      "batch_index": 2
+    },
+    {
+      "prompt": "What are the benefits of exercise?",
+      "response": "Exercise offers numerous benefits for both physical and mental health. Here are some key advantages:\n\n### Physical Health Benefits:\n1. **Cardiovascular Health**: Regular exercise strengthens the heart, improves blood circulation, and lowers blood pressure.\n2. **Weight Management**: Exercise helps in burning calories, which can aid in weight loss or maintenance.\n3. **Muscle Strength and Flexibility**: Regular physical activity can increase muscle strength and flexibility, reducing the risk of injuries.\n4. **Bone Health**: Weight-bearing exercises help in maintaining bone density and reducing the risk of osteoporosis.\n5. **Improved Sleep**: Regular physical activity can improve sleep quality and duration.\n6. **Reduced Chronic Disease Risk**: Exercise can lower the risk of developing conditions such as type 2 diabetes, metabolic syndrome, and certain cancers.\n\n### Mental Health Benefits:\n1. **Stress Reduction**: Exercise releases endorphins, which can improve mood and reduce feelings of anxiety and depression.\n2. **Improved Cognitive Function**: Regular physical activity has been linked to better brain function, including improved memory and concentration.\n3. **Enhanced Self-Esteem**: Achieving fitness goals and seeing improvements in one's physical appearance can boost self-esteem.\n4. **Better Emotional Regulation**: Exercise can provide a healthy outlet for emotional expression and regulation.\n5. **Increased Energy Levels**: Regular physical activity can lead to increased energy levels throughout the day.\n\n### Social and Community Benefits:\n1. **Social Interaction**: Many forms of exercise involve social activities like team sports, group classes, or running groups, fostering social connections.\n2. **Community Involvement**: Participating in group activities or sports can contribute to a sense of belonging and community involvement.\n\n### Additional Benefits:\n1. **Longevity**: Regular exercise is associated with an extended lifespan due to its overall positive impact on health.\n2. **Mental Clarity**: Exercise has been shown to enhance cognitive function and mental clarity, particularly in older adults.\n3. **Immune System Boost**: Moderate exercise can strengthen the immune system, helping the body fight off illnesses more effectively.\n\nIncorporating regular exercise into your routine can significantly enhance your overall well-being. However, it's important to start slowly and gradually increase intensity to avoid injury. Always consult with a healthcare provider before starting any new exercise regimen, especially if you have pre-existing medical conditions.",
+      "latency_sec": 8.09607982635498,
+      "input_tokens": 27,
+      "output_tokens": 475,
+      "total_tokens": 502,
+      "throughput_tps": 58.67037012823707,
+      "system_samples": [
+        {
+          "timestamp": 1777174291.9156735,
+          "cpu_percent": 0.0,
+          "memory_percent": 82.5,
+          "memory_used_gb": 12.8897705078125,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 61.0
+          }
+        },
+        {
+          "timestamp": 1777174292.4680066,
+          "cpu_percent": 16.0,
+          "memory_percent": 82.6,
+          "memory_used_gb": 12.902107238769531,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 62.0
+          }
+        },
+        {
+          "timestamp": 1777174293.023328,
+          "cpu_percent": 22.0,
+          "memory_percent": 82.7,
+          "memory_used_gb": 12.923847198486328,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 62.0
+          }
+        },
+        {
+          "timestamp": 1777174293.5762246,
+          "cpu_percent": 19.2,
+          "memory_percent": 82.9,
+          "memory_used_gb": 12.953872680664062,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 62.0
+          }
+        },
+        {
+          "timestamp": 1777174294.1375866,
+          "cpu_percent": 17.8,
+          "memory_percent": 83.0,
+          "memory_used_gb": 12.975761413574219,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 63.0
+          }
+        },
+        {
+          "timestamp": 1777174294.6983047,
+          "cpu_percent": 19.8,
+          "memory_percent": 83.2,
+          "memory_used_gb": 13.002193450927734,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 63.0
+          }
+        },
+        {
+          "timestamp": 1777174295.2612991,
+          "cpu_percent": 21.6,
+          "memory_percent": 83.3,
+          "memory_used_gb": 13.023548126220703,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 64.0
+          }
+        },
+        {
+          "timestamp": 1777174295.82209,
+          "cpu_percent": 24.2,
+          "memory_percent": 83.3,
+          "memory_used_gb": 13.025421142578125,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 64.0
+          }
+        },
+        {
+          "timestamp": 1777174296.3821347,
+          "cpu_percent": 16.3,
+          "memory_percent": 83.5,
+          "memory_used_gb": 13.045913696289062,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 65.0
+          }
+        },
+        {
+          "timestamp": 1777174296.936248,
+          "cpu_percent": 30.2,
+          "memory_percent": 83.7,
+          "memory_used_gb": 13.075263977050781,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 65.0
+          }
+        },
+        {
+          "timestamp": 1777174297.5070264,
+          "cpu_percent": 19.3,
+          "memory_percent": 83.8,
+          "memory_used_gb": 13.093650817871094,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 65.0
+          }
+        },
+        {
+          "timestamp": 1777174298.0735617,
+          "cpu_percent": 23.0,
+          "memory_percent": 83.8,
+          "memory_used_gb": 13.10092544555664,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 66.0
+          }
+        },
+        {
+          "timestamp": 1777174298.6385934,
+          "cpu_percent": 25.3,
+          "memory_percent": 84.4,
+          "memory_used_gb": 13.186637878417969,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 66.0
+          }
+        },
+        {
+          "timestamp": 1777174299.224455,
+          "cpu_percent": 29.0,
+          "memory_percent": 84.2,
+          "memory_used_gb": 13.154621124267578,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 66.0
+          }
+        },
+        {
+          "timestamp": 1777174299.8083506,
+          "cpu_percent": 30.6,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.128997802734375,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 67.0
+          }
+        }
+      ],
+      "batch_index": 3
+    },
+    {
+      "prompt": "How does photosynthesis work?",
+      "response": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose or other sugars. This process is crucial for life on Earth as it provides the primary energy source for most ecosystems. Here's a step-by-step breakdown of how photosynthesis works:\n\n1. **Light Absorption**: Photosynthesis begins when light is absorbed by pigments in the plant cells. The main pigment responsible for this is chlorophyll, which gives leaves their green color. Other pigments like carotenoids and phycobilins also play roles.\n\n2. **Splitting Water (Photolysis)**: Chlorophyll absorbs light energy, which excites electrons to a higher energy state. These excited electrons are then passed through an electron transport chain, leading to the splitting of water molecules (H₂O) into oxygen (O₂), protons (H⁺), and electrons. Oxygen is released into the atmosphere as a byproduct.\n\n3. **Calvin Cycle (Dark Phase)**: The electrons that were excited are used to reduce NADP+ to NADPH, and the protons from the photolysis are used to create a proton gradient that drives ATP synthesis through chemiosmosis. This energy-rich ATP and NADPH are then used in the Calvin cycle, which takes place in the stroma of chloroplasts.\n\n4. **Carbon Fixation**: In the Calvin cycle, CO₂ from the air is fixed into organic compounds using the enzyme RuBisCO. The fixed CO₂ combines with five molecules of ribulose bisphosphate (RuBP) to form two molecules of 3-phosphoglycerate (3-PGA). These molecules are then reduced using the ATP and NADPH produced earlier to form glyceraldehyde-3-phosphate (G3P).\n\n5. **Regeneration of RuBP**: Some G3P is used to synthesize glucose and other carbohydrates, while others are used to regenerate RuBP so that the cycle can continue. The remaining G3P serves as precursors for other organic compounds.\n\n6. **Release of Glucose**: When glucose is needed by the plant, it is split into pyruvate, which can be converted into other organic compounds or used for respiration.\n\nThis cycle repeats continuously, allowing plants to produce the glucose they need for growth and survival, while also providing the oxygen necessary for aerobic respiration in other organisms.\n\nIt's important to note that while this cycle is called \"light-dependent\" because it uses",
+      "latency_sec": 8.79388952255249,
+      "input_tokens": 26,
+      "output_tokens": 512,
+      "total_tokens": 538,
+      "throughput_tps": 58.22224610474618,
+      "system_samples": [
+        {
+          "timestamp": 1777174300.3910172,
+          "cpu_percent": 0.0,
+          "memory_percent": 83.9,
+          "memory_used_gb": 13.109458923339844,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 0.0,
+            "temperature_c": 64.0
+          }
+        },
+        {
+          "timestamp": 1777174300.961859,
+          "cpu_percent": 37.7,
+          "memory_percent": 83.7,
+          "memory_used_gb": 13.076133728027344,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 67.0
+          }
+        },
+        {
+          "timestamp": 1777174301.5222251,
+          "cpu_percent": 24.1,
+          "memory_percent": 83.9,
+          "memory_used_gb": 13.120735168457031,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 67.0
+          }
+        },
+        {
+          "timestamp": 1777174302.0692368,
+          "cpu_percent": 29.0,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.131423950195312,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 67.0
+          }
+        },
+        {
+          "timestamp": 1777174302.6337566,
+          "cpu_percent": 28.5,
+          "memory_percent": 83.9,
+          "memory_used_gb": 13.111209869384766,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 67.0
+          }
+        },
+        {
+          "timestamp": 1777174303.197514,
+          "cpu_percent": 27.9,
+          "memory_percent": 84.1,
+          "memory_used_gb": 13.145145416259766,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 67.0
+          }
+        },
+        {
+          "timestamp": 1777174303.761691,
+          "cpu_percent": 30.7,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.125625610351562,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 68.0
+          }
+        },
+        {
+          "timestamp": 1777174304.3210235,
+          "cpu_percent": 25.5,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.134822845458984,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 68.0
+          }
+        },
+        {
+          "timestamp": 1777174304.876838,
+          "cpu_percent": 26.3,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.131877899169922,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 68.0
+          }
+        },
+        {
+          "timestamp": 1777174305.4381847,
+          "cpu_percent": 25.0,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.122261047363281,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 69.0
+          }
+        },
+        {
+          "timestamp": 1777174305.99355,
+          "cpu_percent": 27.0,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.135292053222656,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 69.0
+          }
+        },
+        {
+          "timestamp": 1777174306.575726,
+          "cpu_percent": 26.4,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.121379852294922,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 69.0
+          }
+        },
+        {
+          "timestamp": 1777174307.1493003,
+          "cpu_percent": 34.4,
+          "memory_percent": 84.1,
+          "memory_used_gb": 13.148597717285156,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 69.0
+          }
+        },
+        {
+          "timestamp": 1777174307.7237856,
+          "cpu_percent": 27.0,
+          "memory_percent": 84.2,
+          "memory_used_gb": 13.152179718017578,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 99.0,
+            "temperature_c": 70.0
+          }
+        },
+        {
+          "timestamp": 1777174308.2988386,
+          "cpu_percent": 25.2,
+          "memory_percent": 84.0,
+          "memory_used_gb": 13.130970001220703,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 71.0
+          }
+        },
+        {
+          "timestamp": 1777174308.880219,
+          "cpu_percent": 21.4,
+          "memory_percent": 84.1,
+          "memory_used_gb": 13.143112182617188,
+          "gpu": {
+            "memory_used_mb": 7813.0,
+            "memory_total_mb": 8192.0,
+            "utilization_pct": 98.0,
+            "temperature_c": 71.0
+          }
+        }
+      ],
+      "batch_index": 4
+    }
+  ]
+}
